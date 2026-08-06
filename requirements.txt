@@ -1,0 +1,33 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+sqlalchemy>=2.0.0
+alembic>=1.11.1
+psycopg2-binary>=2.9.6
+pgvector>=0.2.0
+pymysql>=1.1.0
+oracledb>=2.0.0
+# SQL Server support requires pyodbc (system-level unixODBC + a Microsoft
+# ODBC Driver for SQL Server, installed separately on the host — see README).
+# pyodbc>=5.1.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+email-validator>=2.1.0
+cryptography>=41.0.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt==4.0.1
+python-multipart>=0.0.6
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+langgraph>=0.0.30
+google-genai>=1.0.0
+sqlglot>=23.0.0
+pypdf>=4.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+celery>=5.3.6
+redis>=5.0.1
+python-dotenv>=1.0.0
+httpx>=0.25.0
+pytest>=7.4.0
+reportlab>=4.0.0  # test-only: used to generate real PDFs for parser tests
